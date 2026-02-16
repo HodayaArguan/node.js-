@@ -1,0 +1,16 @@
+{
+  "name": "23-12-2025",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "dependencies": {
+    "express": "^5.2.1",
+    "i": "^0.3.7",
+    "mongoose": "^8.23.0"
+  }
+}
